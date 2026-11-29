@@ -1,7 +1,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg">
-  <img alt="Lucas Melo dos Santos — Gestão, tecnologia e inteligência artificial" src="./assets/banner-light.svg" width="100%">
+  <img alt="Lucas Melo Santos — Gestão, tecnologia e inteligência artificial" src="./assets/banner-light.svg" width="100%">
 </picture>
 
 [Português](#sobre-mim) · [English](#about-me)
